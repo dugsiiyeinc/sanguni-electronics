@@ -1,0 +1,112 @@
+ <!DOCTYPE html>
+    <html class="no-js"> 
+ <html>
+  <head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <title>Camera & Accessories</title>
+    <meta name="description" content="">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="productdetails.css">
+  </head>
+  <body>
+      <nav class="navbar">
+      <div class="nav-content">
+        <img src="https://sanguni.so/wp-content/uploads/2025/09/sangunielectronics-01.svg" class="logo" alt="logo" id="logo">
+        <div class="nav-right">
+          <div class="search-container">
+            <input type="text" id="searchInput" placeholder="Search products.....">
+          </div>
+          <div class="category-filter">
+            <select id="categoryFilter">
+              <option value="">All Categories</option>
+            </select>
+          </div>
+          <button class="cart-btn" id="cartBtn">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z"/><path d="M3 6h18"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
+            <span class="cart-count" id="cartCount">0</span>
+          </button>
+           <h4 id="user"></h4>
+          <!-- <button id="logOut">Log out</button> -->
+         <button class="login" id="login">Log Out</button>
+        </div>
+      </div>
+       <a href="#" class="toggle-menu">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </a>
+    </nav>
+    </nav>
+    <nav class="Categories">
+      <a href="Product details.html" class="cat-text">Computer & Accessories</a>
+      <a href="" class="cat-text">Mobile & Accessories</a>
+      <a href="camera.html" class="cat-text">Camera & Accessories</a>
+      <a href="#productDetails" class="cat-text">Printer & Ink</a>
+      <a href="#productDetails" class="cat-text">Home Applagiances</a>
+      <a href="#productDetails" class="cat-text">Stationary</a >
+      <a href="#productDetails" class="cat-text">Featured Products</a>
+    </nav>
+    <main class="main-content">
+      <h3>Camera & Accessories</h3>
+      <div class="products-grid" id="productDetails">
+      </div>
+    </main>
+  
+     <div class="footer">
+        <div class="footer-logo">
+        <img src="https://sanguni.so/wp-content/uploads/2025/09/sangunielectronics-01.svg" class="logo" alt="logo">
+        <div class="socialmedia">
+          <i class="fa-brands fa-facebook"></i>
+          <i class="fa-brands fa-instagram"></i>
+          <i class="fa-brands fa-tiktok"></i>
+          <i class="fa-brands fa-youtube"></i>
+        </div>  
+      </div>
+        <div class="quick-links">
+          <h4>quick Links</h4>
+          <a href=""> <i class="fa-solid fa-angle-right"></i> Shop </a>
+          <a href=""> <i class="fa-solid fa-angle-right"></i> Privacy Policy </a>
+          <a href=""> <i class="fa-solid fa-angle-right"></i> Terms and Conditions</a>
+          <a href=""> <i class="fa-solid fa-angle-right"></i> Contact Us </a>
+        </div>
+        <div class="top-gatigories">
+          <h4>Top Gatigories</h4>
+          <a href=""> <i class="fa-solid fa-angle-right"></i> Computer & Accessories</a>
+          <a href=""> <i class="fa-solid fa-angle-right"></i> Coffee Machine Geepas</a>
+          <a href=""> <i class="fa-solid fa-angle-right"></i> DJI Osmo Mobile 8 Gimbal</a>
+          <a href=""> <i class="fa-solid fa-angle-right"></i>Samsung Galaxy Tab S11 </a>
+          <a href=""> <i class="fa-solid fa-angle-right"></i> Stationary </a>
+        </div>
+      <div class="douwnload-now">
+        <h4>Douwnload Now</h4>
+          <img src="https://sanguni.so/wp-content/uploads/2022/12/google-play.svg" alt="sumsung logo">
+          <img src="https://sanguni.so/wp-content/uploads/2022/12/app-store.svg" alt=" apple logo">
+      </div>
+      </div>
+    
+      <footer> Copyright © 2025  Sanguni General Trading LLC Clone-Maria -  All Rights Reserved.</footer>
+     <div class="modal"  id="cartModal" >
+      <div class="modal-content">
+        <button class="close-btn" id="closeCartModal">
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>
+        </button>
+        
+          <h2>Your Cart</h2>
+        <div id="cartItems" class="cart-items">           
+        </div>
+        <div class="cart-total">
+          <span>Total:</span>
+          <span id="cartTotal">0</span>
+        </div>
+        <button class="checkout-btn" id="checkoutBtn">Proceed to Checkout</button>
+      </div>
+    </div>
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    <script src="productdetails.js"></script>
+    <script src="main.js"></script>
+    <script src="camera.js"></script>
+  </body>
+ </html>
