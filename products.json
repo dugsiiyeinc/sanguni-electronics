@@ -1,0 +1,184 @@
+{
+  "latest_products": [
+    {
+      "id": 1,
+      "name": "HP Headphones Wireless",
+      "categories": [
+        "Computer & Accessories",
+        "Accessories",
+        "Headset",
+        "Latest Products"
+      ],
+      "price": "30.00",
+      "rating": 4,
+      "image": "https://sanguni.so/wp-content/uploads/2025/12/headphoen-1-01-262x300.jpg"
+    },
+    {
+      "id": 2,
+      "name": "Speaker Outdoor L208 100W",
+      "categories": ["Home Appliances", "TV", "Latest Products"],
+      "price": "70.00",
+      "rating": 5,
+      "image": "https://sanguni.so/wp-content/uploads/2025/12/Product-Size-01-scaled.jpg"
+    },
+    {
+      "id": 3,
+      "name": "Coffee Machine Geepas",
+      "categories": [
+        "Home Appliances",
+        "Kitchen",
+        "Latest Products",
+        "New Arrivals"
+      ],
+      "price": "145.00",
+      "rating": 4,
+      "image": "https://sanguni.so/wp-content/uploads/2025/11/coffe-2-01-scaled.jpg"
+    },
+    {
+      "id": 4,
+      "name": "DJI Osmo Mobile 8 Gimbal",
+      "categories": [
+        "Camera & Accessories",
+        "Camera",
+        "Tripod",
+        "Latest Products",
+        "New Arrivals"
+      ],
+      "price": "180.00",
+      "rating": 4,
+      "image": "https://sanguni.so/wp-content/uploads/2025/11/8-01-scaled.jpg"
+    },
+    {
+      "id": 5,
+      "name": "Samsung Galaxy Tab S11",
+      "categories": [
+        "Mobile & Accessories",
+        "Tablet",
+        "Latest Products",
+        "New Arrivals"
+      ],
+      "price": "1300.00",
+      "rating": 5,
+      "image": "https://sanguni.so/wp-content/uploads/2025/10/tab-s10lite-1-01-scaled.jpg"
+    },
+    {
+    "id": 6,
+    "name": "Projector Maxwell Spectra",
+    "categories": [
+      "Computer Accessories",
+      "Laptop Accessories",
+      "Computer Projector"
+    ],
+    "price": "210.00",
+    "image": "https://sanguni.so/wp-content/uploads/2025/11/spectra-1-01-scaled.jpg"
+  },
+  {
+    "id": 7,
+    "name": "Projector Borrego Smart 2",
+    "categories": [
+      "Home Appliances",
+      "Home Projectors"
+    ],
+    "price": "70.00",
+    "image": "https://sanguni.so/wp-content/uploads/2025/04/projector-1-01.jpg"
+  },
+  {
+    "id": 8,
+    "name": "PlayStation 5 Digital Edition",
+    "categories": [
+      "Latest Products",
+      "New Arrivals"
+    ],
+    "price": "560.00",
+    "image": "https://sanguni.so/wp-content/uploads/2025/11/PS51-01-scaled.jpg"
+  },
+  {
+    "id": 9,
+    "name": "Microsoft Surface Pro X Elite",
+    "categories": [
+      "Latest Products",
+      "New Arrivals"
+    ],
+    "price": "1350.00",
+    "image": "https://sanguni.so/wp-content/uploads/2025/11/xelite-1-01-scaled.jpg"
+  },
+  {
+    "id": 10,
+    "name": "iPhone 13 Pro Max",
+    "categories": [
+      "Latest Products",
+      "New Arrivals"
+    ],
+    "price": "199.99",
+    "image": "https://sanguni.so/wp-content/uploads/2025/11/17-02-01-scaled.jpg"
+  },
+  {
+    "id": 11,
+    "name": "iPad Pro M4 11",
+    "categories": [
+      "Mobile & Accessories",
+      "iPad",
+      "Discounted Products"
+    ],
+    "price": "1260.00",
+    "image": "https://sanguni.so/wp-content/uploads/2025/03/Apple-iPad-Pro-11-01-scaled.jpg"
+  },
+  {
+    "id": 12,
+    "name": "Samsung Galaxy S25 Ultra",
+    "categories": [
+      "Mobile & Accessories",
+      "Samsung",
+      "Discounted Products"
+    ],
+    "price": "1050.00",
+    "image": "https://sanguni.so/wp-content/uploads/2025/03/S25-01-scaled.jpg"
+  }
+],
+"brands": [
+  {
+    "id": 1,
+    "name": "Apple",
+    "slug": "apple",
+    "description": "Consumer electronics and software",
+    "logo": "https://sanguni.so/wp-content/uploads/2025/04/apple-brand-01.jpg",
+    "website": "https://www.apple.com"
+  },
+  {
+    "id": 2,
+    "name": "ASUS",
+    "slug": "asus",
+    "description": "PCs, motherboards and hardware",
+    "logo": "https://sanguni.so/wp-content/uploads/2023/01/wd-em-brand-asus.jpg",
+    "website": "https://www.asus.com"
+  },
+  {
+    "id": 3,
+    "name": "Canon",
+    "slug": "canon",
+    "description": "Imaging and optical products",
+    "logo": "https://sanguni.so/wp-content/uploads/2023/01/wd-em-brand-canon.jpg",
+    "website": "https://www.canon.com"
+  },
+  {
+    "id": 4,
+    "name": "Dell",
+    "slug": "dell",
+    "description": "Computers and enterprise solutions",
+    "logo": "https://sanguni.so/wp-content/uploads/2023/01/wd-em-brand-dell.jpg",
+    "website": "https://www.dell.com"
+  },
+  {
+    "id": 5,
+    "name": "HP",
+    "slug": "hp",
+    "description": "Personal computers and printers",
+    "logo": "https://sanguni.so/wp-content/uploads/2023/01/wd-em-brand-hp.jpg",
+    "website": "https://www.hp.com"
+  }
+
+]
+
+}
+
+

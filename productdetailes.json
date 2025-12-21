@@ -1,0 +1,175 @@
+{
+  "ComputerAccessories": [
+    {
+      "id": 1,
+      "name": "Adapter Dell Org",
+      "category": "Computer & Accessories",
+      "price": "25.00",
+      "image": "https://sanguni.so/wp-content/uploads/2025/03/Adaptor-dell-org-1-01-1200x1372.jpg"
+    },
+    {
+      "id": 2,
+      "name": "Adapter HP Af-yare Org",
+      "category": "Computer & Accessories",
+      "price": "35.00",
+      "image": "https://sanguni.so/wp-content/uploads/2025/03/Hp-org-af-yare-01-1200x1372.jpg"
+    },
+    {
+      "id": 3,
+      "name": "Adapter HP Org",
+      "category": "Computer & Accessories",
+      "price": "28.00",
+      "image": "https://sanguni.so/wp-content/uploads/2025/03/Hp-org-1-01-1200x1372.jpg"
+    },
+    {
+      "id": 4,
+      "name": "Adapter Power MagSafe",
+      "category": "Computer & Accessories",
+      "price": "37.00",
+      "image": "https://sanguni.so/wp-content/uploads/2025/05/45w-magsafe-01-01-1200x1372.jpg"
+    },
+   
+    {
+      "id": 7,
+      "name": "Adapter Power USB-C 30W",
+      "category": "Computer & Accessories",
+      "price": "45.00",
+      "image": "https://sanguni.so/wp-content/uploads/2025/05/usb-c-30w-power-adapter-01-1200x1372.jpg"
+    },
+    {
+      "id": 8,
+      "name": "Adapter Power USB-C 61W",
+      "category": "Computer & Accessories",
+      "price": "48.00",
+      "image": "https://sanguni.so/wp-content/uploads/2025/05/usb-c-30w-power-adapter-01-1200x1372.jpg"
+    },
+     {
+      "id": 5,
+      "name": "Adapter Power MagSafe",
+      "category": "Computer & Accessories",
+      "price": "40.00",
+      "image": "https://sanguni.so/wp-content/uploads/2025/05/45w-magsafe-01-01-1200x1372.jpg"
+    },
+    {
+      "id": 11,
+      "name": "Adapter USB-C VGA Multiport",
+      "category": "Computer & Accessories",
+      "price": "13.00",
+      "image": "https://sanguni.so/wp-content/uploads/2025/05/usb-3.0-to-vga-01-1200x1372.jpg"
+    },
+    {
+      "id": 12,
+      "name": "Apple MacBook Air M4",
+      "category": "Laptop",
+      "price": "1360.00",
+      "image": "https://sanguni.so/wp-content/uploads/2025/08/Ai4-1-01-1200x1372.jpg"
+    },
+    {
+      "id": 6,
+      "name": "Adapter Power MagSafe",
+      "category": "Computer & Accessories",
+      "price": "38.00",
+      "image": "https://sanguni.so/wp-content/uploads/2025/05/45w-magsafe-01-01-1200x1372.jpg"
+    },
+    {
+      "id": 9,
+      "name": "Adapter USB 3.0 to HDTV",
+      "category": "Computer & Accessories",
+      "price": "14.5",
+      "image": "https://sanguni.so/wp-content/uploads/2025/05/usb-c-61w-power-adapter-01-1200x1372.jpg"
+    },
+    {
+      "id": 10,
+      "name": "Adapter USB 3.0 to VGA",
+      "category": "Computer & Accessories",
+      "price": "9.00",
+      "image": "https://sanguni.so/wp-content/uploads/2025/05/usb-3.0-to-hdtv-adaptor-01-1200x1372.jpg"
+    }
+  ],
+    "CameraAccessories": [
+    {
+      "id": 1,
+      "name": "Camera Sony α7 III Body",
+      "category": "Camera & Accessories",
+      "price": "1500.00",
+      "image": "https://sanguni.so/wp-content/uploads/2025/04/Sony-a7-III-Body-01-1200x1371.jpg"
+    },
+    {
+      "id": 2,
+      "name": "Camera Sony Alpha 7 IV",
+      "category": "Camera & Accessories",
+      "price": "1900.00",
+      "image": "https://sanguni.so/wp-content/uploads/2025/04/Sony-a7-III-Body-01-1200x1371.jpg"
+    },
+    {
+      "id": 3,
+      "name": "Canon EOS R5 + RF 50mm",
+      "category": "Camera & Accessories",
+      "price": "2700.00",
+      "image": "https://sanguni.so/wp-content/uploads/2025/10/r5-01-1200x1372.jpg"
+    },
+    {
+      "id": 4,
+      "name": "DJI Osmo Mobile 6 Gimbal",
+      "category": "Camera & Accessories",
+      "price": "180.00",
+      "image": "https://sanguni.so/wp-content/uploads/2025/11/8-01-1200x1372.jpg"
+    },
+    {
+      "id": 5,
+      "name": "Flash Speedlight YN560 IV",
+      "category": "Camera & Accessories",
+      "price": "74.00",
+      "image": "https://sanguni.so/wp-content/uploads/2025/04/speed-light-2-01-1200x1371.jpg"
+    },
+    {
+      "id": 6,
+      "name": "Flash Video Light for Camera",
+      "category": "Camera & Accessories",
+      "price": "90.00",
+      "image": "https://sanguni.so/wp-content/uploads/2025/04/FLASH-LIGHT-300-2-01-1200x1372.jpg"
+    },
+    {
+      "id": 7,
+      "name": "Flash Video Light Kit",
+      "category": "Camera & Accessories",
+      "price": "124.00",
+      "image": "https://sanguni.so/wp-content/uploads/2025/04/FLASH-LIGHT-600-01-1200x1372.jpg"
+    },
+    {
+      "id": 8,
+      "name": "Gimbal DJI RS 4",
+      "category": "Camera & Accessories",
+      "price": "470.00",
+      "image": "https://sanguni.so/wp-content/uploads/2025/04/TRIPOD-DJI-OMS-6-2-01-1200x1372.jpg"
+    },
+    {
+      "id": 9,
+      "name": "Gimbal DJI RS 4 Pro Combo",
+      "category": "Camera & Accessories",
+      "price": "960.00",
+      "image": "https://sanguni.so/wp-content/uploads/2025/04/TRIPOD-DJI-RS4-2-01-1200x1372.jpg"
+    },
+    {
+      "id": 10,
+      "name": "Gimbal DJI RS 4 Mini",
+      "category": "Camera & Accessories",
+      "price": "380.00",
+      "image": "https://sanguni.so/wp-content/uploads/2025/04/RS4-PRO-COM-01-1200x1372.jpg"
+    },
+    {
+      "id": 11,
+      "name": "Handheld LED Photography Light",
+      "category": "Camera & Accessories",
+      "price": "45.00",
+      "image": "https://sanguni.so/wp-content/uploads/2025/04/TRIPOD-TIKTOK-FM-128-RGB-01-1200x1372.jpg"
+    },
+    {
+      "id": 12,
+      "name": "Microphone BlueYeti",
+      "category": "Microphone Camera",
+      "price": "185.00",
+      "image": "https://sanguni.so/wp-content/uploads/2025/07/blueyeti-2-01-1200x1372.jpg"
+    }
+  ]
+}
