@@ -9,6 +9,10 @@ The platform enables customers to browse select and purchase electronic products
 
 ## 📖 Project Overview
 
+## Registeration section
+<img width="1355" height="927" alt="Image" src="https://github.com/user-attachments/assets/42da4620-087d-4126-b127-5c373fd9763b" />
+
+
 This is a Clone project Js created to practice:
 - Semantic HTML structuring
 - CSS styling and layout principles
