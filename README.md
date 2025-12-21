@@ -3,7 +3,7 @@
 The Sanguni Electronics Clone is an e-commerce Website Mobile application designed to replicate the core features and functionality of Sanguni Electronics.
 The platform enables customers to browse select and purchase electronic products online in a simple and user-friendly way. [Dugsiiye](https://github.com/dugsiiyeinc/sanguni-electronics).
 
-🚀 Check it out live: [https://health-check-eight-lake.vercel.app/](https://health-check-eight-lake.vercel.app/)
+🚀 Check it out live: [Sanguni Electronics](https://sanguni-electronics.vercel.app/)
 
 ---
 
@@ -36,7 +36,7 @@ The design showcases personal information, interests, and skills — with simpli
 
 - **Maryama Mohamed**  
 
-Proud students of [Dugsiiye](https://github.com/dugsiiyeinc/sanguni-electronics)
+ Proud one of  students of [Dugsiiye](https://github.com/dugsiiyeinc/sanguni-electronics)
 
 ---
 
