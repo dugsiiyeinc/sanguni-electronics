@@ -9,7 +9,7 @@ The platform enables customers to browse select and purchase electronic products
 
 ## 📖 Project Overview
 
-This is a beginner-friendly portfolio webpage created to practice:
+This is a Clone project Js created to practice:
 - Semantic HTML structuring
 - CSS styling and layout principles
 - Interactive Javascript
@@ -23,8 +23,11 @@ The design showcases personal information, interests, and skills — with simpli
 
 
 📱 Product Listings: Mobile phones, electronics, and accessories
+
 🔍 Search & Filters: Filter products by category, brand, and price
+
 🛍️ Shopping Cart & Checkout: Add products and place orders
+
 👤 User Accounts: Registration and login system
 
 ---
